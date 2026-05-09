@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  myapp:
+    image: kanzler95/my_app_image
+    container_name: CarDelearShipApi
+    ports:
+      - "8018:8080"
+    environment:
+      - ASPNETCORE_URLS=http://+:8080
+      - ASPNETCORE_ENVIRONMENT=Development
